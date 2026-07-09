@@ -1,0 +1,10 @@
+Flask==3.0.3
+Flask-SQLAlchemy==3.1.1
+Flask-JWT-Extended==4.6.0
+Flask-CORS==4.0.1
+bcrypt==4.1.3
+mediapipe==0.10.14
+opencv-python-headless==4.10.0.84
+numpy==1.26.4
+python-dotenv==1.0.1
+gunicorn==22.0.0
